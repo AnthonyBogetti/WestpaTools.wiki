@@ -2,6 +2,6 @@
 
 [[https://github.com/atbogetti/wess/blob/master/docs/wiki_images/WESS_logo_cropped.png|alt=octocat]]
 
-WESS is a python program useful for analyzing HDF5 output files from WESTPA simulations. Below are some helpful links.
+WESS ('''W'''eighted '''E'''nsemble '''S'''imulation Analysis '''S'''uite) is a python program useful for analyzing HDF5 output files from WESTPA simulations. Below are some helpful links.
 
 [[Sphinx Documentation|https://wess.readthedocs.io/en/latest/index.html]]
