@@ -4,4 +4,4 @@
 
 WestpaTools is a python program useful for analyzing HDF5 output files from WESTPA simulations. Below are some helpful links.
 
-[[Sphinx Documentation|https://wess.readthedocs.io/en/latest/index.html]]
+[[Sphinx Documentation|https://westpatools.readthedocs.io/en/latest/index.html]]
