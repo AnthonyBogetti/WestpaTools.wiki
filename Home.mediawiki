@@ -1,6 +1,6 @@
 ==Welcome to WestpaTools!==
 
-[[https://github.com/atbogetti/wess/blob/master/docs/wiki_images/WESS_logo_cropped.png|alt=octocat]]
+[[https://github.com/atbogetti/wess/blob/master/docs/wiki_images/westpatools_cropped.png|alt=octocat]]
 
 WestpaTools is a python program useful for analyzing HDF5 output files from WESTPA simulations. Below are some helpful links.
 
